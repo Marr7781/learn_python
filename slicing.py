@@ -39,7 +39,12 @@ data[1:3] = [200, 300] #10,200,300,40,50
 print(data)
 
 #trik buat sisipin elemen
-data[2:2] = [25, 27, 29] # disisipin setelah index 2
+data[2:2] = [25, 27, 29] # disisipin sebelum index 2
+
+# |  "Andi"  |  "Budi"  |  "Citra"  |  "Deni"  |
+# 0          1          2           3          4
+
+# krn konsep pointer/index di pytho kek gini
 # krn rentangnya 0 jd ga ganti apa2
 print(data)
 

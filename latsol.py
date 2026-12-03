@@ -7,3 +7,8 @@ print(berita[3:6])
 
 sandi = "xNxOxHxTxYxPx"
 print(sandi[-2::-2])
+
+antrean = ["Andi", "Budi", "Citra", "Deni"]
+
+antrean[2:2] = ["VIP1", "VIP2"]
+print(antrean)
