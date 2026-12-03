@@ -47,4 +47,5 @@ print("TYPE CONVERSION")
 data1 = 3.14
 print(type(data1))
 
-# konversi: int(), float(), str(), bool()
+# konversi: int(), float(), str(), bool(), list()
+# tuple(), dict()
