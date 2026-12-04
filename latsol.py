@@ -12,3 +12,27 @@ antrean = ["Andi", "Budi", "Citra", "Deni"]
 
 antrean[2:2] = ["VIP1", "VIP2"]
 print(antrean)
+
+#-------------------
+
+with open("dummy-file/experiment_log.txt", "w") as f:
+    f.write("epoch=1 | loss=0.8421 | acc=0.61" \
+    "\nepoch=2 | loss=0.5190 | acc=0.78")
+
+with open("dummy-file/experiment_log.txt", "a") as f:
+    f.write("\nepoch=3 | loss=0.3412 | acc=0.86")
+
+with open("dummy-file/experiment_log.txt", "r") as f:
+    content = f.readlines() #buat list baru
+    bol = lambda x: True if x >= 0.78 else False
+    for line in content:
+        clean_content = line.strip().split("|")
+        num = float(clean_content[2].split("=")[1])
+        ans = bol(num)
+        print(ans)
+        
+
+
+
+
+
