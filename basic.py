@@ -4,7 +4,7 @@
 # print(f"ur name is {name} right?")
 
 
-#FUNCTION
+#! FUNCTION
 
 def calc(benar, total):
     if total == 0:
@@ -17,7 +17,16 @@ def calc(benar, total):
 skor = calc(45,50)
 print(skor)
 
-# FOR LOOP
+#? default parameter value
+
+#disc punya defualt value 10, klo ga diinut discnya, berarit pake 10
+def price(amount, disc = 10):
+    return 
+
+price(5)
+price(20, 15) #defualtnya dr disc bisa ditimpa 
+
+#! FOR LOOP
 
 buah = ["apel", "jeruk", "mangga"]
 for b in buah:
@@ -40,7 +49,7 @@ for key, value in data.items():
     print(f"{key} = {value}")
 
 
-# TYPE CONVERSION
+#! TYPE CONVERSION
 print("TYPE CONVERSION")
 
 #cek data type
