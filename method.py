@@ -39,7 +39,13 @@ print(passing_grades)
 
 # bisa sort str, int, list dll
 
+#! .join()
+#method utk gabungan list/tuple
 
+x = ["1", "2", "3"]
+print(", ".join(x))
+#di setiap elemen yg ada di list, kita join, tp tmabahkan ", "
+# cuma bisah join yg string aja
 
 
 #? note: .strip(), .split(), int(), float() return value baru

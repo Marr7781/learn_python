@@ -31,6 +31,30 @@ with open("dummy-file/experiment_log.txt", "r") as f:
         ans = bol(num)
         print(ans)
         
+#? ---------------------------------
+from pathlib import Path
+
+dat = Path("metadata")
+
+list = []
+
+for file in dat.glob("*"):
+    text_content = file.read_text(encoding="utf-8")
+
+    if file.is_file():
+        list.append({
+            "file_name": file.name,
+            "text_content": text_content,
+            "character_sum": len(text_content)
+        })
+
+for x in list:
+    print(x)
+
+
+
+
+
 
 
 
