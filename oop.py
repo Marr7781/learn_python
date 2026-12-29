@@ -1,31 +1,44 @@
-# OOP
+class Dog:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+        print("this always running") 
 
-#access modifier 
-#outer class bisa ambil data dr inner public
+    def add_one(self, num):
+        sum = num + 1
+        print(f"theres {sum} {self.name}, age: {self.age}")
 
-# __ >> private (semua ga bisa akses, cuma bisa diakses di dlm classnya)
-# _ >> protected (cuma object turuanna yg bisa akses)
+    def get_name(self):
+        return self.name
 
+    def set_age(self, age):
+        self.age = age
 
-#ini inner clas & typenya public
-class Player:
-    #attribute
-    name = 'john'
-    __salary = 1_000_000 #klo __X, itu private, ga bisa diakses
+dog1 = Dog("david", 13)
+dog1.add_one(1)
 
-    #method
-    def get_salary(self): #self itu keseluruhan class Player
-        return self.__salary # krn self itu object di dlm class, jadinya bisa akses salary
+dog2 = Dog("dave", 23)
+dog2.add_one(1)
+print(dog2.name)
 
-#ini outer class
-player = Player() #buat object baru dr object class Player
-print(f"{player.name}")
+dog3 = Dog("ben", 21)
+print(dog3.get_name())
+dog3.set_age(12)
+print(dog3.age)
 
-player.name = "marv"
-print(f"{player.name}")
-
-player3 = Player()
-# print(player3.salary) # "has no attribute salary"
+print("=====")
 
 
-print(player.get_salary())
+
+# dog1 = object = product of class
+# class Dog = class
+# def ... = method
+
+# 1. __init__ method always executed (like useEvent in react)
+# 2. self is like a joint attribute between the method
+# >> each method could access other method attribute
+
+# 3. def __init__(self, name) 
+# >> name act like defualt value
+# >> so, its mandatory to always include them int he object
+# e.g. dog1 = Dog("dave")
